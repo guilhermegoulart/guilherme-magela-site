@@ -71,7 +71,7 @@ export default function Contato() {
             {contatos.map((c) => (
               <a
                 key={c.label}
-                href={c.link}
+                href={c.link}aaa
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-4 group"

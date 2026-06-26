@@ -1,5 +1,5 @@
-import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 
 export default function Depoimentos() {
   return (
@@ -10,15 +10,11 @@ export default function Depoimentos() {
         transition={{ duration: 0.6 }}
         className="text-center max-w-lg"
       >
-        <span className="text-5xl">⭐</span>
-
-        <h2 className="text-4xl font-bold text-white mt-6 mb-4">
-          Em breve
-        </h2>
+        <h2 className="text-4xl font-bold text-white mt-6 mb-4">Em breve</h2>
 
         <p className="text-gray-400 leading-relaxed mb-8">
-          Os depoimentos dos meus alunos estarão aqui em breve. 
-          Quer ser um dos primeiros?
+          Os depoimentos dos meus alunos estarão aqui em breve. Quer ser um dos
+          primeiros?
         </p>
 
         <Link
@@ -29,5 +25,5 @@ export default function Depoimentos() {
         </Link>
       </motion.div>
     </main>
-  );
+  )
 }
